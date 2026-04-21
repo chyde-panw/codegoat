@@ -18,3 +18,5 @@ ENV DATABASE_PASSWORD="SuperSecretPassword123!"
 
 # A simple command to make the Dockerfile valid
 RUN echo "Testing Cortex AppSec SCA, IaC, and Secrets..."
+
+# END
